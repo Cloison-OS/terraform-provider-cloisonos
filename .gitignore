@@ -1,0 +1,6 @@
+/terraform-provider-cloisonos
+/dist/
+.terraform/
+*.tfstate
+*.tfstate.*
+.env
